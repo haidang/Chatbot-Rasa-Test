@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat with RASA</title>
+</head>
+<body>
+  <h1>RASA Web Chat</h1>
+  <div id="chat"></div>
+  <input id="msg" placeholder="Nhập tin nhắn..." />
+  <button onclick="sendMessage()">Gửi</button>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script>
+    const socket = io();
+
+    socket.on('bot_response', (msg) => {
+      document.getElementById('chat').innerHTML += '<div><b>Bot:</b> ' + msg + '</div>';
+    });
+
+    function sendMessage() {
+      const input = document.getElementById('msg');
+      const message = input.value;
+      socket.emit('user_message', message);
+      document.getElementById('chat').innerHTML += '<div><b>You:</b> ' + message + '</div>';
+      input.value = '';
+    }
+  </script>
+</body>
+</html>
