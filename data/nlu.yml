@@ -1,91 +1,41 @@
 version: "3.1"
 
 nlu:
-- intent: greet
-  examples: |
-    - hey
-    - hello
-    - hi
-    - hello there
-    - good morning
-    - good evening
-    - moin
-    - hey there
-    - let's go
-    - hey dude
-    - goodmorning
-    - goodevening
-    - good afternoon
+  - intent: greet
+    examples: |
+      - xin chào
+      - chào bạn
+      - hello
+      - hi
+      - chào anh/chị
+      - em chào
 
-- intent: goodbye
-  examples: |
-    - cu
-    - good by
-    - cee you later
-    - good night
-    - bye
-    - goodbye
-    - have a nice day
-    - see you around
-    - bye bye
-    - see you later
+  - intent: goodbye
+    examples: |
+      - tạm biệt
+      - hẹn gặp lại
+      - bye
+      - cảm ơn bạn, mình sẽ quay lại sau
+      - thôi mình đi đây
 
-- intent: affirm
-  examples: |
-    - yes
-    - y
-    - indeed
-    - of course
-    - that sounds good
-    - correct
+  - intent: choose_service
+    examples: |
+      - tôi muốn sử dụng dịch vụ
+      - tôi muốn được tư vấn
+      - tôi muốn gửi yêu cầu
+      - bạn có thể giúp tôi không
+      - tôi cần hỗ trợ
 
-- intent: deny
-  examples: |
-    - no
-    - n
-    - never
-    - I don't think so
-    - don't like that
-    - no way
-    - not really
+  - intent: choose_product_consulting
+    examples: |
+      - tôi muốn tư vấn sản phẩm
+      - sản phẩm nào phù hợp với tôi
+      - giới thiệu sản phẩm giúp tôi
+      - tôi quan tâm đến sản phẩm bên bạn
 
-- intent: mood_great
-  examples: |
-    - perfect
-    - great
-    - amazing
-    - feeling like a king
-    - wonderful
-    - I am feeling very good
-    - I am great
-    - I am amazing
-    - I am going to save the world
-    - super stoked
-    - extremely good
-    - so so perfect
-    - so good
-    - so perfect
-
-- intent: mood_unhappy
-  examples: |
-    - my day was horrible
-    - I am sad
-    - I don't feel very well
-    - I am disappointed
-    - super sad
-    - I'm so sad
-    - sad
-    - very sad
-    - unhappy
-    - not good
-    - not very good
-    - extremly sad
-    - so saad
-    - so sad
-
-- intent: bot_challenge
-  examples: |
-    - are you a bot?
-    - are you a human?
-    - am I talking to a bot?
-    - am I talking to a human?
+  - intent: specify_need
+    examples: |
+      - tôi làm trong ngành nhà hàng
+      - tôi cần giải pháp quản lý nhân sự
+      - bên tôi là công ty vận tải
+      - tôi cần phần mềm quản lý bán hàng

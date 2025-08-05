@@ -3,31 +3,25 @@ version: "3.1"
 intents:
   - greet
   - goodbye
-  - affirm
-  - deny
-  - mood_great
-  - mood_unhappy
-  - bot_challenge
+  - choose_service
+  - choose_product_consulting
+  - specify_need
 
 responses:
   utter_greet:
-  - text: "Hey! How are you?"
+    - text: "Chào bạn! Tôi có thể giúp gì cho bạn hôm nay?"
 
-  utter_cheer_up:
-  - text: "Here is something to cheer you up:"
-    image: "https://i.imgur.com/nGF1K8f.jpg"
+  utter_ask_more:
+    - text: "Bạn muốn tư vấn sản phẩm, nhận báo giá hay gửi yêu cầu hỗ trợ?"
 
-  utter_did_that_help:
-  - text: "Did that help you?"
+  utter_ask_industry:
+    - text: "Bạn đang làm trong lĩnh vực nào để tôi tư vấn phù hợp hơn?"
 
-  utter_happy:
-  - text: "Great, carry on!"
+  utter_suggest_solution:
+    - text: "Cảm ơn bạn. Tôi sẽ gợi ý các giải pháp phù hợp trong lĩnh vực này."
 
   utter_goodbye:
-  - text: "Bye"
-
-  utter_iamabot:
-  - text: "I am a bot, powered by Rasa."
+    - text: "Chúc bạn một ngày tốt lành. Tạm biệt!"
 
 session_config:
   session_expiration_time: 60
